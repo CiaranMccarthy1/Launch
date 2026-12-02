@@ -1,0 +1,19 @@
+{
+  "name": "@ciaranmccarthy1/launch",
+  "version": "1.1.0",
+  "description": "Candid startup validation, go-to-market, fundraising, and dilution analysis for Claude Code and Codex.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CiaranMccarthy1/Launch.git"
+  },
+  "files": [
+    ".claude-plugin/marketplace.json",
+    "plugins/launch/plugin.json",
+    "plugins/launch/.claude-plugin/plugin.json",
+    "plugins/launch/.codex-plugin/plugin.json",
+    "plugins/launch/skills/launch/SKILL.md",
+    "plugins/launch/skills/launch/references/"
+  ],
+  "publishConfig": { "access": "public" }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "ciaran-launch",
+  "owner": { "name": "Ciaran" },
+  "plugins": [
+    {
+      "name": "launch",
+      "source": "./plugins/launch",
+      "description": "Candid startup validation, go-to-market, fundraising, and dilution analysis.",
+      "category": "Productivity"
+    }
+  ]
+}

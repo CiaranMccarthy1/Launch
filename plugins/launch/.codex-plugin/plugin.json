@@ -1,0 +1,10 @@
+{
+  "name": "launch",
+  "version": "1.1.0",
+  "description": "Candid startup validation, go-to-market, fundraising, and dilution analysis.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Launch",
+    "category": "Productivity"
+  }
+}

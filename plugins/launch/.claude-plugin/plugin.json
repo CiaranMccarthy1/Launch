@@ -1,0 +1,8 @@
+{
+  "name": "launch",
+  "version": "1.1.0",
+  "description": "Candid startup validation, go-to-market, fundraising, and dilution analysis.",
+  "author": { "name": "Ciaran" },
+  "repository": "https://github.com/CiaranMccarthy1/Launch",
+  "license": "MIT"
+}
